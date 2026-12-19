@@ -14,7 +14,14 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
-Add code here
+
+<img width="597" height="266" alt="image" src="https://github.com/user-attachments/assets/308ec03d-2e1d-487f-84eb-896f6d804ce8" />
+
 ## Output
 
+<img width="401" height="128" alt="image" src="https://github.com/user-attachments/assets/0f25c848-68c8-4775-99cf-7b5d37324a6f" />
+
+
 ## Result
+
+Thus the code is written and executed successfully
